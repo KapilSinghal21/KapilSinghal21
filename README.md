@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 # Hi, I'm Kapil Singhal 👋  
 
-## Data Engineering Intern | Building Scalable Data Systems  
+## Data Engineering Intern | Cloud & DevOps Learner
 
 I’m a **Data Engineering Intern at Celebal Technologies (CEI Program)** focused on building **end-to-end data pipelines**, working with **Python, SQL, and cloud technologies**.  
 
