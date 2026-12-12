@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 ## Associate Data Engineer | Cloud & DevOps Learner
 
-I’m a **Associate Data Engineer at Celebal Technologies ** focused on building **end-to-end data pipelines** . 
+I’m a **Associate Data Engineer at Celebal Technologies** focused on building **end-to-end data pipelines** . 
 
 ---
 
